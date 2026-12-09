@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
+| [0290-word-pattern](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0290-word-pattern) |
 | [0496-next-greater-element-i](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0859-buddy-strings](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0859-buddy-strings) |
 | [0904-fruit-into-baskets](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0904-fruit-into-baskets) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
+| [0290-word-pattern](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0541-reverse-string-ii) |
 | [0657-robot-return-to-origin](https://github.com/Anukalp09/LeetCode_Solutions/tree/master/0657-robot-return-to-origin) |
